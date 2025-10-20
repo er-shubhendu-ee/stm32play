@@ -53,3 +53,60 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+###############################################################################
+# STM32CubeIDE - Safe .gitignore
+# Keeps project + CubeMX settings, ignores build and user-specific files only
+###############################################################################
+
+# Build output directories
+Debug/
+Release/
+build/
+out/
+
+# Compiled objects and binary images
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.srec
+*.axf
+
+# Temporary / backup files
+*.bak
+*.tmp
+*.log
+*.swp
+*~
+*.orig
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# STM32CubeIDE workspace-level metadata (user-specific)
+.metadata/
+*workspace/
+.vscode/
+
+# Eclipse / STM32CubeIDE auto-generated local files
+# (These are user-specific, not project configuration)
+.local/
+.recommenders/
+.externalToolBuilders/
+
+# Optional: CubeMX backups and autosaves
+*.ioc-backup*
+*.ioc-temp*
+
+###############################################################################
+# Keep these intentionally (DO NOT ignore):
+# - .project, .cproject, .settings/       → contains include paths, toolchain info
+# - .launch files                         → debug/run configurations
+# - Core/, Drivers/, Middlewares/, USB/,  → generated sources
+# - *.ioc                                 → CubeMX project definition
+###############################################################################
